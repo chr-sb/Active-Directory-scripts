@@ -1,6 +1,6 @@
 # Active Directory Lab: PowerShell Scripts
 
-PowerShell scripts for a home Active Directory lab: a Windows Server 2025 domain controller and a Windows 11 client in VirtualBox. They populate about 1,000 users, sort them into department OUs, and trim the directory when the client VM lagged under the load.
+PowerShell scripts for a home Active Directory lab: a Windows Server 2025 domain controller and a Windows 11 client in VirtualBox. Together, they create 1,000 users, sort them into department OUs and manager sub-OUs, and trim the total amount of users for relieving VM lag.
 
 Lab write-up: [Touring a Beginner's Active Directory Lab](https://medium.com/@chris.wbalaoro/touring-a-beginners-active-directory-lab-30809903edcb)
 
@@ -26,6 +26,6 @@ Adapted from [Josh Madakor's Active Directory Tutorial](https://www.youtube.com/
 
 #### Notes
 
-- **Lab use only.** Some code in these scripts are hardcoded placeholders. These weren't intended for general production.
+- **Lab use only**: Some code in these scripts are hardcoded placeholders. These weren't intended for general production.
 - Run from an elevated PowerShell window on the domain controller.
 - The delete script removes accounts permanently and without a confirmation prompt (`-Confirm:$false`).
